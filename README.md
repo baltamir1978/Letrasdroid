@@ -1,12 +1,21 @@
-# Letrasdroid
+<p align="center"><img src="docs/icono.png" width="96" alt="Icono de Letras"></p>
 
-En el móvil se llama **Letras**. Escucha la música que suena alrededor, reconoce la canción con
-Shazam y muestra su letra sincronizada, resaltando la línea que se está cantando.
+<h1 align="center">Letras</h1>
 
-Versión para Android de [Letras (Letrasios)](https://github.com/baltamir1978/Letrasios), la app de
-iOS, escrita desde cero en Kotlin + Jetpack Compose, con la app original como especificación.
+<p align="center"><b>Escucha la música que suena, reconoce la canción y enseña su letra sincronizada</b></p>
 
-**Estado: 0.1.3** (22-nov-2026), sin probar todavía en el móvil. Ver `CLAUDE.md`.
+<p align="center"><img alt="versión: 0.1.3" src="https://img.shields.io/badge/versi%C3%B3n-0.1.3-2E7D32"> <img alt="Android: 12+" src="https://img.shields.io/badge/Android-12%2B-3DDC84?logo=android&logoColor=white"> <img alt="GrapheneOS: sin Google" src="https://img.shields.io/badge/GrapheneOS-sin%20Google-1A73E8"> <img alt="Kotlin: Compose" src="https://img.shields.io/badge/Kotlin-Compose-7F52FF?logo=kotlin&logoColor=white"></p>
+
+<p align="center">
+  <img src="docs/capturas/letras-escuchando.webp" width="220" alt="Escuchando">
+  <img src="docs/capturas/letras-historial.webp" width="220" alt="Historial de canciones reconocidas">
+</p>
+
+Es la versión para Android de [Letras (Letrasios)](https://github.com/baltamir1978/Letrasios), la app de iOS, escrita desde cero en Kotlin + Jetpack Compose. Va como APK suelto, fuera de Google Play: reconoce con la misma petición que la app de Shazam, que no es pública.
+
+## Descargar
+
+El APK firmado de la última versión está en **[Releases](../../releases/latest)**: se descarga y se abre en el móvil.
 
 ## Qué hace
 
