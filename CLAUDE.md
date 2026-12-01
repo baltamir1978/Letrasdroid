@@ -45,7 +45,7 @@ Hecho, traducido de Letrasios:
 - Colores de `Theme.swift` (verde #0B6F53 / menta #4FD8A6), icono de iOS
   (`Tools/icono-desde-ios.sh`), 6 idiomas desde el catálogo de iOS (`Tools/strings-desde-ios.py`).
 
-Falta: widgets o accesos directos si Bruno los quiere.
+Widgets y accesos directos: Bruno no los quiere (1-dic-2026).
 
 ## La especificación es el original
 
