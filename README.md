@@ -31,6 +31,7 @@ El APK firmado de la última versión está en **[Releases](../../releases/lates
 - **Historial** por días, con carátula y hora; el corazón marca favoritas, que sobreviven a
   «Borrar».
 - Enlace a una búsqueda en **YouTube** de la canción.
+- **Modo escritorio** (pantallas grandes, ventanas y plegables): riel de navegación y contenido centrado, sin recrearse al cambiar el tamaño de la ventana.
 - Modo claro y oscuro, TalkBack, 6 idiomas (es, en, fr, de, it, pt). Sin cuentas ni analítica.
 
 ## Pila
